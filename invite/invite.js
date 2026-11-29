@@ -38,10 +38,10 @@
     : `redplate://invite/${token}`;
   open.hidden = false;
   document.getElementById('install-ios').hidden = android;
+  document.getElementById('install-android').hidden = !android;
   document.getElementById('install-help').hidden = false;
-  message.textContent = android
-    ? 'Red Plate is not on Google Play yet. If you already installed it, open your friend’s invite below.'
-    : 'Already have Red Plate? Open your friend’s profile below. Otherwise, install the app first.';
+  message.textContent =
+    'Already have Red Plate? Open your friend’s profile below. Otherwise, install the app first.';
 
   // Give Safari's Smart App Banner the complete invite for its Open action.
   document.querySelector('meta[name="apple-itunes-app"]').content =

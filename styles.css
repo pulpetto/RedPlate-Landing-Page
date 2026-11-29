@@ -208,6 +208,13 @@
     border-width: 0 1px 1px 0;
   }
 
+  .store-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
   .store-button {
     --cut: 0.5rem;
 
@@ -238,6 +245,7 @@
     color: #fff;
     cursor: pointer;
     text-align: left;
+    text-decoration: none;
     transition: background-color 160ms ease, filter 160ms ease, transform 160ms ease;
   }
 
@@ -283,7 +291,7 @@
     transform: translateY(0);
   }
 
-  .apple-mark {
+  .store-mark {
     position: relative;
     z-index: 1;
     width: 1.85rem;
