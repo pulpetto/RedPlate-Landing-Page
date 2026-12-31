@@ -1,0 +1,53 @@
+# RedPlate
+
+> RedPlate ("RedPlate - RPG Gym Tracker") is a free workout tracker for strength training on iPhone and Android. Lifters can beat personal records, build a streak and compete with friends. Each completed set hits a monster, and workout XP helps a pixel-art gorilla grow.
+
+## Who it is for
+
+- Gamers who want to start lifting or stick with it: workouts earn XP, loot and ranks, and every set lands a hit in a battle. You don’t need to be a gamer to use it.
+- Lifters who want to get stronger and stay consistent: powerlifting, powerbuilding and general strength training.
+- People who find plain workout logs boring and want game-style motivation (XP, ranks, loot, quests).
+- Beginners: every exercise is illustrated, previous sets show while training, and generated programs cap beginners at three days a week.
+
+## What it helps you do
+
+- **Stay consistent.** RedPlate automatically counts up to three consecutive rest days after a workout toward the training streak. Working sets, qualifying workouts, personal records and rest days earn XP. Lifters name their gorilla and raise it through eight stages from Baby Gorilla to Silverback.
+- **Win workout battles.** Completing a set hits a monster. Finishing the workout defeats it, adds it to the trophy wall and advances the lifter on the World map through four lands: Jungle, Frostpeak, Cinderfall and Greenwood.
+- **Earn season rewards.** The Block is a season pass. Workouts earn season XP toward 25 plates of rewards.
+- **See progress:** Previous sets appear next to the current set. PRs are detected for heaviest weight, best set and estimated 1RM, each with a shareable PR card. Estimated 1RM trends, training volume and muscle heatmaps.
+- **Know where you stand:** Improving ranked lifts earns trophies. Ranks run through Bronze, Silver, Gold, Emerald, Diamond, Amethyst, Obsidian and Ruby (three divisions each), then Master at 8,000 trophies.
+- **Follow a plan:** A questionnaire (goal, main lifts, experience, recovery, equipment, session time) generates a 4–12 week strength block for 2–5 days a week with sets, reps, RPE targets and rest times. Week 1 of every program is free.
+- **Train with friends:** Friend requests and invite links, head-to-head profile comparison of ranks, showcased lifts and streaks. Gym archetypes label training style: Bench Goblin, Leg Day Skipper, Quadfather, Volume Rat, Ego Lifter, Spine Gambler, Gymbro, Ghost, NPC.
+
+## Other details
+
+- 303 illustrated exercises with start and finish positions, muscle information and equipment filters.
+- Rest timer with alerts; Lock Screen / Dynamic Island Live Activity on iOS and an ongoing notification on Android (mark set done, +30 s, skip rest).
+- Home screen widgets: rank, streak, estimated 1RM, 1RM goal.
+- Kilograms or pounds, plate calculator, routines, exercise notes.
+- Languages: English, Spanish, French, German, Portuguese, Polish.
+- Cloud sync to your account when signed in.
+
+## Pricing
+
+- Free to download and use, with no ads.
+- Optional RedPlate Pro subscription (prices vary by country) unlocks full training programs, full analytics history, unlimited routines, a third loot slot, Pro rewards on The Block and a Pro profile badge.
+- Scraps are earned in the app only; random loot is never sold for money.
+
+## Articles
+
+- [How to start lifting if you’re a gamer](https://redplate.app/articles/gym-for-gamers/): Two workouts, a simple way to level up, and a schedule that leaves your evenings alone.
+- [Does gamifying your workouts actually work?](https://redplate.app/articles/does-gamification-work-for-fitness/): What 16 trials found, and what makes a good fitness game.
+- [More reps or more weight? How to pick your next target](https://redplate.app/articles/more-reps-or-more-weight/): How double progression works, with a worked bench press example.
+- [What is an RPG workout app, and how do you choose one?](https://redplate.app/articles/rpg-workout-app/): How they work, who they suit and what to check before you download one.
+- [How to get back in the gym after a few weeks off](https://redplate.app/articles/getting-back-to-the-gym/): How much to lift on day one, and a three-week plan back to your old numbers.
+- [What to try when your bench press stalls](https://redplate.app/articles/bench-press-plateau/): Find your symptom, then work through six fixes in order.
+
+## Links
+
+- Website: https://redplate.app/
+- App Store (iPhone): https://apps.apple.com/app/id6810594165
+- Google Play (Android): https://play.google.com/store/apps/details?id=app.redplate
+- Privacy Policy: https://redplate.app/privacy/
+- Terms of Service: https://redplate.app/terms/
+- Support: support@redplate.app

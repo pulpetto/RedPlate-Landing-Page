@@ -2,85 +2,543 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>RedPlate: RPG Gym Tracker & Workout Log for iPhone and Android</title>
     <meta
       name="description"
-      content="RedPlate — chase personal records and keep pushing forward."
+      content="RedPlate is a free gym tracker that plays like an RPG. Log sets to battle monsters, beat your records and raise a gorilla. For gamers and anyone getting stronger."
     />
-    <meta name="theme-color" content="#090708" />
-    <title>RedPlate — Chase PRs</title>
+    <link rel="canonical" href="https://redplate.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#080607" />
+    <meta name="apple-itunes-app" content="app-id=6810594165" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RedPlate" />
+    <meta property="og:url" content="https://redplate.app/" />
+    <meta property="og:title" content="RedPlate | Level up your lifts" />
+    <meta
+      property="og:description"
+      content="Turn your workouts into an RPG. Beat your last lift, battle monsters and build a gym habit that sticks. Free on iPhone and Android."
+    />
+    <meta property="og:image" content="https://redplate.app/assets/game/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Level up your lifts with RedPlate. A pixel art gorilla grips a loaded barbell in front of a red sunset." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RedPlate | Level up your lifts" />
+    <meta
+      name="twitter:description"
+      content="Turn your workouts into an RPG. Beat your last lift, battle monsters and build a gym habit that sticks. Free on iPhone and Android."
+    />
+    <meta name="twitter:image" content="https://redplate.app/assets/game/share.png" />
+
     <link rel="icon" type="image/png" sizes="any" href="./assets/redplate_icon.png" />
     <link rel="apple-touch-icon" href="./assets/redplate_icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Handjet:wght@300..900&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt" />
+    <link rel="preload" as="image" href="./assets/game/deadlift.png" fetchpriority="high" />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/jersey-10.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/dm-sans.woff2" crossorigin />
     <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./landing.js"></script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://redplate.app/#org",
+            "name": "RedPlate",
+            "url": "https://redplate.app/",
+            "logo": "https://redplate.app/assets/redplate_icon.png",
+            "email": "support@redplate.app",
+            "sameAs": [
+              "https://apps.apple.com/app/id6810594165",
+              "https://play.google.com/store/apps/details?id=app.redplate"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://redplate.app/#website",
+            "name": "RedPlate",
+            "url": "https://redplate.app/",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://redplate.app/#org"
+            }
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://redplate.app/#app",
+            "name": "RedPlate - RPG Gym Tracker",
+            "alternateName": "RedPlate",
+            "description": "RedPlate is an RPG workout tracker for gamers, lifters and beginners. Compare each set with your last workout, see personal records, build a streak and compete with friends. Your sets defeat monsters and earn XP that helps your gorilla grow.",
+            "applicationCategory": "HealthApplication",
+            "applicationSubCategory": "Workout tracker",
+            "operatingSystem": "iOS, Android",
+            "audience": {
+              "@type": "Audience",
+              "audienceType": "Gamers, strength training beginners and lifters"
+            },
+            "url": "https://redplate.app/",
+            "downloadUrl": [
+              "https://apps.apple.com/app/id6810594165",
+              "https://play.google.com/store/apps/details?id=app.redplate"
+            ],
+            "image": "https://redplate.app/assets/redplate_icon.png",
+            "screenshot": [
+              "https://redplate.app/assets/screens/battle.png",
+              "https://redplate.app/assets/screens/progress.png",
+              "https://redplate.app/assets/screens/cinderfall.png",
+              "https://redplate.app/assets/screens/silverback.png"
+            ],
+            "inLanguage": [
+              "en",
+              "es",
+              "fr",
+              "de",
+              "pt",
+              "pl"
+            ],
+            "featureList": [
+              "Workout log with sets, reps, weight and RPE",
+              "Previous sets shown while you train",
+              "Rest timer with Lock Screen and Dynamic Island controls",
+              "Personal records and estimated 1RM trends",
+              "Shareable PR cards",
+              "Generated 4-12 week strength programs",
+              "Strength ranks from Bronze to Ruby and Master",
+              "Training streaks with automatic rest days",
+              "Gorilla evolution driven by workout XP",
+              "Quests, achievements and workout loot",
+              "Friends and head-to-head rank comparison",
+              "Gym archetypes",
+              "303 illustrated exercises",
+              "Home screen widgets",
+              "Kilograms or pounds",
+              "Workout battles and world exploration"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Free to download. Optional RedPlate Pro subscription."
+            },
+            "publisher": {
+              "@id": "https://redplate.app/#org"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://redplate.app/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is RedPlate?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "RedPlate is a free gym tracker for iPhone and Android that plays like an RPG. You log sets, reps and weight as you would in any workout log. Each set also hits a monster, and your training earns XP that grows your gorilla."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to be a gamer to like it?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Gamers will feel at home with the monsters, loot and ranks, but there’s a full strength log underneath. If you want to get stronger and keep showing up, it works for you too."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What can I do for free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can log workouts, track personal records, battle monsters, raise your gorilla and compete with friends for free, with no ads. The optional RedPlate Pro subscription adds full programs, unlimited routines, longer analytics history and extra rewards."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use RedPlate on iPhone and Android?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Download RedPlate from the App Store or Google Play. Sign in to sync your saved workouts across devices."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What if I’m new to lifting?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Start with an empty workout or follow a program built around your goals, equipment and schedule. Each exercise has illustrations showing the start and finish positions. The first week of every program is free."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do my lifts turn into battles?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Each set you finish lands a hit on a monster. Finish your workout to win the fight, put the monster on your trophy wall and move forward on the map."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will a rest day break my streak?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "After a workout, RedPlate automatically counts up to three consecutive days off as rest. Train again by the fourth day to keep your streak going."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do strength ranks work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Improve your ranked lifts to earn trophies. You start at Bronze and work through Silver, Gold, Emerald, Diamond, Amethyst, Obsidian and Ruby. At 8,000 trophies you reach Master."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use pounds or kilograms?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Choose either unit in the app. The plate calculator shows you how to load the bar in your preferred unit."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which languages does RedPlate support?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "English, Spanish, French, German, Portuguese and Polish."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
-  <body>
-    <div class="page-shell">
-      <main class="hero" aria-labelledby="app-name">
-        <header class="wordmark">
-          <p class="eyebrow" aria-hidden="true">EST. MMXXVI</p>
-          <h1 id="app-name">RedPlate</h1>
-          <p class="tagline">Chase PRs</p>
-        </header>
+  <body class="home">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="apple" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.79 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.1v-.01ZM12.03 7.25C11.88 5.02 13.69 3.18 15.77 3c.29 2.58-2.34 4.5-3.74 4.25Z"/>
+      </symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path fill="#00d1ff" d="M2 1.1Q1.5 1.6 1.5 3v18q0 1.5.6 2l11-11Z"/>
+        <path fill="#00e676" d="M2 1.1q1-1 2.6-.1l13.1 7.4-4.9 4.1Z"/>
+        <path fill="#ff3d5d" d="M2.1 23q1 .9 2.5 0l13.1-7.4-4.9-4Z"/>
+        <path fill="#ffca28" d="m13 12 4.2-3.9 4.3 2.4q2.2 1.5 0 3l-4.3 2.4Z"/>
+      </symbol>
+    </svg>
 
-        <div class="mascot-frame" aria-hidden="true">
-          <span class="corner corner--top-left"></span>
-          <span class="corner corner--top-right"></span>
-          <img
-            class="mascot"
-            src="./assets/brick_static.png"
-            width="100"
-            height="100"
-            alt=""
-          />
-          <span class="corner corner--bottom-left"></span>
-          <span class="corner corner--bottom-right"></span>
-        </div>
-
-        <div class="store-buttons">
-          <button class="store-button" type="button" aria-label="Download RedPlate on the App Store — coming soon">
-            <svg class="store-mark" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.79 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.53 4.1v-.01ZM12.03 7.25C11.88 5.02 13.69 3.18 15.77 3c.29 2.58-2.34 4.5-3.74 4.25Z" />
-            </svg>
-            <span class="store-copy">
-              <span class="store-kicker">Coming soon on the</span>
-              <span class="store-name">App Store</span>
-            </span>
-          </button>
-          <a
-            class="store-button"
-            href="https://play.google.com/store/apps/details?id=app.redplate"
-            target="_blank"
-            rel="noopener"
-            aria-label="Get RedPlate on Google Play"
-          >
-            <svg class="store-mark" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z" />
-            </svg>
-            <span class="store-copy">
-              <span class="store-kicker">Get it on</span>
-              <span class="store-name">Google Play</span>
-            </span>
-          </a>
-        </div>
-      </main>
-
-      <footer class="footer">
-        <div class="footer-contact">
-          <span class="footer-label">Get in touch</span>
-          <a class="footer-email" href="mailto:support@redplate.app">support@redplate.app</a>
-        </div>
-        <nav class="legal-links" aria-label="Legal">
-          <a class="legal-link" href="./privacy/">Privacy Policy</a>
-          <a class="legal-link" href="./terms/">Terms of Service</a>
-          <a class="legal-link" href="./delete-account/">Delete Account</a>
+    <header class="topbar">
+      <div class="wrap bar">
+        <a class="brand" href="./" aria-label="RedPlate home">
+          <img src="./assets/game/plate.png" width="48" height="48" alt="" />
+          <span>Red<span>Plate</span></span>
+        </a>
+        <nav class="navigation" id="navigation" aria-label="Main">
+          <a href="#battle">Try a battle</a>
+          <a href="#results">Results</a>
+          <a href="#evolution">Your gorilla</a>
+          <a href="#articles">Articles</a>
+          <a href="#faq">FAQ</a>
         </nav>
-      </footer>
-    </div>
+        <a class="button download-button" href="#download">Download<span class="free"> free</span></a>
+        <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu" hidden>
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-scene">
+          <img src="./assets/game/deadlift.png" fetchpriority="high" width="336" height="168"
+            alt="A pixel art silverback grips a barbell loaded with red plates against a crimson mountain sunset." />
+          <div class="embers" aria-hidden="true"></div>
+        </div>
+        <div class="wrap hero-content">
+          <h1 id="hero-title">Get hooked on getting <span>stronger.</span></h1>
+          <p class="lead">RedPlate is the gym tracker that plays like an RPG. Log a set, land a punch, and come back to beat your last workout.</p>
+          <div class="stores">
+            <a class="store" href="https://apps.apple.com/app/id6810594165" aria-label="Download RedPlate on the App Store">
+              <svg width="38" height="38" aria-hidden="true"><use href="#apple"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=app.redplate" aria-label="Get RedPlate on Google Play">
+              <svg width="29" height="29" aria-hidden="true"><use href="#play"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+          </div>
+          <p class="fineprint">Free to download, with no ads</p>
+        </div>
+      </section>
+
+      <section class="battle" id="battle" aria-labelledby="battle-title">
+        <div class="wrap">
+          <div class="battle-intro">
+            <h2 id="battle-title">Your next set is a punch</h2>
+            <p>Beat last week’s numbers and take down the <span data-foe>Hellhound</span>. Go on, log a set.</p>
+          </div>
+          <div class="arena">
+            <div class="stage">
+              <canvas id="stage" width="960" height="352" role="img" aria-label="A pixel art silverback faces a monster in front of an erupting volcano."></canvas>
+              <div class="hud" aria-hidden="true">
+                <span class="foe-name" data-foe>Hellhound</span>
+                <span class="health"><i></i></span>
+              </div>
+            </div>
+            <div class="log">
+              <div class="sets">
+                <div class="set set-head"><span>Bench (lb)</span><span>Last week</span><span>Today</span><span></span></div>
+                <div class="set"><span>Set 1</span><span>135 × 8</span><strong>135 × 9</strong><button type="button" class="button" disabled aria-label="Log set 1">Log set</button></div>
+                <div class="set"><span>Set 2</span><span>135 × 8</span><strong>140 × 8</strong><button type="button" class="button" disabled aria-label="Log set 2">Log set</button></div>
+                <div class="set"><span>Set 3</span><span>135 × 7</span><strong>145 × 6</strong><button type="button" class="button" disabled aria-label="Log set 3">Log set</button></div>
+              </div>
+              <div class="victory" tabindex="-1">
+                <img src="./assets/loot/chest.png" width="96" height="96" alt="" />
+                <div>
+                  <h3><span data-foe>Hellhound</span> defeated</h3>
+                  <p>You beat last week on every set. Now try it with real weight.</p>
+                </div>
+                <div class="victory-actions">
+                  <a class="button get-app" href="#download">Get RedPlate free</a>
+                  <button type="button" class="again">Fight another monster</button>
+                </div>
+              </div>
+            </div>
+            <p class="sr-only" id="battle-status" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="results wrap" id="results" aria-label="What you get out of RedPlate">
+        <div class="panel proof">
+          <div class="panel-copy">
+            <h2>See the proof you’re getting stronger</h2>
+            <p>Last time’s numbers sit right beside today’s set, so you always know what to beat. An extra rep here, a heavier set there, and three months later you’re looking at a line that climbs.</p>
+          </div>
+          <div class="phones">
+            <div class="phone">
+              <img src="./assets/screens/progress.webp" width="640" height="1391" loading="lazy" alt="RedPlate’s progress screen, with estimated one-rep max rising over three months." />
+            </div>
+            <div class="phone">
+              <img src="./assets/screens/pr.webp" width="640" height="1391" loading="lazy" alt="A glowing NEW PR sign lights up during a workout in RedPlate." />
+            </div>
+          </div>
+        </div>
+
+        <div class="panel streak">
+          <h2>Keep showing up</h2>
+          <p>Rest days count too. Take up to three in a row and your streak keeps growing, so recovery never sets you back to zero.</p>
+          <p class="tally" aria-hidden="true"><b>7</b> day streak</p>
+          <div class="week" role="img" aria-label="A seven-day streak made of four workouts and three rest days.">
+            <span class="trained"><img src="./assets/game/fire.png" width="16" height="16" alt="" />Mon</span>
+            <span>Tue</span>
+            <span class="trained"><img src="./assets/game/fire.png" width="16" height="16" alt="" />Wed</span>
+            <span class="trained"><img src="./assets/game/fire.png" width="16" height="16" alt="" />Thu</span>
+            <span>Fri</span>
+            <span class="trained"><img src="./assets/game/fire.png" width="16" height="16" alt="" />Sat</span>
+            <span>Sun</span>
+          </div>
+        </div>
+
+        <div class="panel ranks">
+          <h2>Give your friends someone to chase</h2>
+          <p>Stronger lifts earn trophies. Climb from Bronze to Master and compare ranks with the people you train with.</p>
+          <ol class="ladder">
+            <li><img src="./assets/ranks/bronze.png" width="80" height="80" loading="lazy" alt="" /><span>Bronze</span></li>
+            <li><img src="./assets/ranks/silver.png" width="80" height="80" loading="lazy" alt="" /><span>Silver</span></li>
+            <li><img src="./assets/ranks/gold.png" width="80" height="80" loading="lazy" alt="" /><span>Gold</span></li>
+            <li><img src="./assets/ranks/emerald.png" width="80" height="80" loading="lazy" alt="" /><span>Emerald</span></li>
+            <li><img src="./assets/ranks/diamond.png" width="80" height="80" loading="lazy" alt="" /><span>Diamond</span></li>
+            <li><img src="./assets/ranks/amethyst.png" width="80" height="80" loading="lazy" alt="" /><span>Amethyst</span></li>
+            <li><img src="./assets/ranks/obsidian.png" width="80" height="80" loading="lazy" alt="" /><span>Obsidian</span></li>
+            <li><img src="./assets/ranks/ruby.png" width="80" height="80" loading="lazy" alt="" /><span>Ruby</span></li>
+            <li><img src="./assets/ranks/master.png" width="80" height="80" loading="lazy" alt="" /><span>Master</span></li>
+          </ol>
+        </div>
+
+        <div class="panel plan">
+          <div class="panel-copy">
+            <h2>Walk in knowing what to do</h2>
+            <p>New to lifting, or stuck in a rut? Get a 4 to 12 week program built around your goal, your equipment and your schedule. The first week of every program is free.</p>
+          </div>
+          <div class="lifters" aria-hidden="true">
+            <i style="background-image: url('./assets/exercises/squat.webp')"></i>
+            <i style="background-image: url('./assets/exercises/bench.webp')"></i>
+            <i style="background-image: url('./assets/exercises/deadlift.webp')"></i>
+          </div>
+        </div>
+      </section>
+
+      <section class="evolution" id="evolution" aria-labelledby="evolution-title">
+        <div class="wrap evolution-grid">
+          <div class="lair">
+            <div class="gorilla" role="img" aria-label="Your gorilla"></div>
+          </div>
+          <div class="evolution-copy">
+            <h2 id="evolution-title">You put in the work. He gets huge.</h2>
+            <p>Name your baby gorilla and train him into a Silverback. Your sets and personal records make him grow, so you can see how far you’ve both come.</p>
+            <div class="growth" aria-live="off">
+              <strong id="stage-name">Silverback</strong>
+              <span id="stage-time">About 15 months in</span>
+            </div>
+            <div class="stages" role="group" aria-label="Choose a stage of evolution">
+              <button type="button" data-time="Day one" aria-pressed="false"><img src="./assets/gorilla/evolution_1.png" width="128" height="128" loading="lazy" alt="Baby Gorilla" /></button>
+              <button type="button" data-time="After 3 workouts" aria-pressed="false"><img src="./assets/gorilla/evolution_2.png" width="128" height="128" loading="lazy" alt="Young Gorilla" /></button>
+              <button type="button" data-time="About 1 month in" aria-pressed="false"><img src="./assets/gorilla/evolution_3.png" width="128" height="128" loading="lazy" alt="Rookie Gorilla" /></button>
+              <button type="button" data-time="About 2.5 months in" aria-pressed="false"><img src="./assets/gorilla/evolution_4.png" width="128" height="128" loading="lazy" alt="Athletic Gorilla" /></button>
+              <button type="button" data-time="About 5 months in" aria-pressed="false"><img src="./assets/gorilla/evolution_5.png" width="128" height="128" loading="lazy" alt="Powerhouse" /></button>
+              <button type="button" data-time="About 8 months in" aria-pressed="false"><img src="./assets/gorilla/evolution_6.png" width="128" height="128" loading="lazy" alt="Titan" /></button>
+              <button type="button" data-time="About 11 months in" aria-pressed="false"><img src="./assets/gorilla/evolution_7.png" width="128" height="128" loading="lazy" alt="Apex Gorilla" /></button>
+              <button type="button" data-time="About 15 months in" aria-pressed="true"><img src="./assets/gorilla/evolution_8.png" width="128" height="128" loading="lazy" alt="Silverback" /></button>
+            </div>
+            <p class="footnote">Times are based on about five workouts a week.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="articles wrap" id="articles" aria-labelledby="articles-title">
+        <div class="articles-intro">
+          <h2 id="articles-title">Train smarter</h2>
+          <p>Short, practical guides for gamers, beginners and anyone chasing a bigger lift. <a href="./articles/">See all articles</a></p>
+        </div>
+        <!--
+          Adding an article: copy a folder in /articles/, then add a card here and in
+          /articles/index.html, a <url> in sitemap.xml and a line in llms.txt.
+          The first card is the large featured one. Extra cards fill the row below.
+        -->
+        <div class="article-grid">
+          <article>
+            <img loading="lazy" src="./assets/articles/final_boss.webp" alt="" width="1086" height="362" />
+            <div>
+              <h3><a href="./articles/gym-for-gamers/">How to start lifting if you’re a gamer</a></h3>
+            </div>
+          </article>
+          <article>
+            <img loading="lazy" src="./assets/articles/dumbbell_army.webp" alt="" width="1032" height="344" />
+            <div>
+              <h3><a href="./articles/does-gamification-work-for-fitness/">Does gamifying your workouts actually work?</a></h3>
+            </div>
+          </article>
+          <article>
+            <img loading="lazy" src="./assets/articles/bull_rush.webp" alt="" width="1086" height="362" />
+            <div>
+              <h3><a href="./articles/more-reps-or-more-weight/">More reps or more weight? How to pick your next target</a></h3>
+            </div>
+          </article>
+          <article>
+            <img loading="lazy" src="./assets/articles/cinderfall.webp" alt="" width="1200" height="400" />
+            <div>
+              <h3><a href="./articles/rpg-workout-app/">What is an RPG workout app, and how do you choose one?</a></h3>
+            </div>
+          </article>
+          <article>
+            <img loading="lazy" src="./assets/articles/angry_gorilla.webp" alt="" width="1086" height="362" />
+            <div>
+              <h3><a href="./articles/getting-back-to-the-gym/">How to get back in the gym after a few weeks off</a></h3>
+            </div>
+          </article>
+          <article>
+            <img loading="lazy" src="./assets/articles/melting_plate.webp" alt="" width="1086" height="362" />
+            <div>
+              <h3><a href="./articles/bench-press-plateau/">What to try when your bench press stalls</a></h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq wrap" id="faq" aria-labelledby="faq-title">
+        <div>
+          <h2 id="faq-title">Got questions?</h2>
+          <p>Ask us at <a href="mailto:support@redplate.app">support@redplate.app</a></p>
+        </div>
+        <div class="faq-list">
+            <details>
+              <summary>What is RedPlate?</summary>
+              <p>RedPlate is a free gym tracker for iPhone and Android that plays like an RPG. You log sets, reps and weight as you would in any workout log. Each set also hits a monster, and your training earns XP that grows your gorilla.</p>
+            </details>
+            <details>
+              <summary>Do I need to be a gamer to like it?</summary>
+              <p>No. Gamers will feel at home with the monsters, loot and ranks, but there’s a full strength log underneath. If you want to get stronger and keep showing up, it works for you too.</p>
+            </details>
+            <details>
+              <summary>What can I do for free?</summary>
+              <p>You can log workouts, track personal records, battle monsters, raise your gorilla and compete with friends for free, with no ads. The optional RedPlate Pro subscription adds full programs, unlimited routines, longer analytics history and extra rewards.</p>
+            </details>
+            <details>
+              <summary>Can I use RedPlate on iPhone and Android?</summary>
+              <p>Yes. Download RedPlate from the App Store or Google Play. Sign in to sync your saved workouts across devices.</p>
+            </details>
+            <details>
+              <summary>What if I’m new to lifting?</summary>
+              <p>Start with an empty workout or follow a program built around your goals, equipment and schedule. Each exercise has illustrations showing the start and finish positions. The first week of every program is free.</p>
+            </details>
+            <details>
+              <summary>How do my lifts turn into battles?</summary>
+              <p>Each set you finish lands a hit on a monster. Finish your workout to win the fight, put the monster on your trophy wall and move forward on the map.</p>
+            </details>
+            <details>
+              <summary>Will a rest day break my streak?</summary>
+              <p>After a workout, RedPlate automatically counts up to three consecutive days off as rest. Train again by the fourth day to keep your streak going.</p>
+            </details>
+            <details>
+              <summary>How do strength ranks work?</summary>
+              <p>Improve your ranked lifts to earn trophies. You start at Bronze and work through Silver, Gold, Emerald, Diamond, Amethyst, Obsidian and Ruby. At 8,000 trophies you reach Master.</p>
+            </details>
+            <details>
+              <summary>Can I use pounds or kilograms?</summary>
+              <p>Yes. Choose either unit in the app. The plate calculator shows you how to load the bar in your preferred unit.</p>
+            </details>
+            <details>
+              <summary>Which languages does RedPlate support?</summary>
+              <p>English, Spanish, French, German, Portuguese and Polish.</p>
+            </details>
+          </div>
+      </section>
+
+      <section class="closing" id="download" aria-labelledby="download-title">
+        <img class="boss" src="./assets/battle/final_boss.webp" width="1810" height="603" loading="lazy" alt="A lone lifter faces a giant gorilla at the end of a dark red gym." />
+        <div class="wrap closing-content">
+          <h2 id="download-title">Your first boss is waiting</h2>
+          <p>Download RedPlate free and turn your next workout into a win.<span class="scan"> Scan a code with your phone, or pick your store.</span></p>
+          <div class="get">
+            <img class="qr" src="./assets/game/app-store.png" width="156" height="156" alt="QR code for the App Store" loading="lazy" />
+            <div class="stores">
+            <a class="store" href="https://apps.apple.com/app/id6810594165" aria-label="Download RedPlate on the App Store">
+              <svg width="38" height="38" aria-hidden="true"><use href="#apple"/></svg>
+              <span><small>Download on the</small>App Store</span>
+            </a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=app.redplate" aria-label="Get RedPlate on Google Play">
+              <svg width="29" height="29" aria-hidden="true"><use href="#play"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+            </div>
+            <img class="qr" src="./assets/game/google-play.png" width="172" height="172" alt="QR code for Google Play" loading="lazy" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap footer-inner">
+        <a class="brand" href="./" aria-label="RedPlate home">
+          <img src="./assets/game/plate.png" width="48" height="48" alt="" loading="lazy" />
+          <span>Red<span>Plate</span></span>
+        </a>
+        <nav aria-label="Footer">
+          <a href="./articles/">Articles</a>
+          <a href="./privacy/">Privacy Policy</a>
+          <a href="./terms/">Terms of Service</a>
+          <a href="./delete-account/">Delete account</a>
+          <a href="mailto:support@redplate.app">Contact</a>
+        </nav>
+        <small>© 2026 RedPlate</small>
+      </div>
+    </footer>
   </body>
 </html>
